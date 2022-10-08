@@ -4,13 +4,13 @@ Head on over to the [Discord Developer Portal](https://discord.com/developers) a
 
 ## Main Portal
 ![MainPortal](docs/MainPortal.png)
-When you first enter the Developer portal, you will be directed to the Applications Page, as indicated on the top-left side of the page.
+When you first enter the [Developer Portal](https://discord.com/developers), you will be directed to the Applications Page, as indicated on the top-left side of the page.
 
 The page will show any applications that you have created on the bottom section, and can be selected if that is the game you want to use. However, if you need to create a new application, click on the "New Application" button on the top right of the page.
 
 ## Applicable Settings
 ![applicableSettings](docs/applicableSettings.png)
-After navigating to the desired application, we are only concerned with the "General Information" and "Rich Presence" sections, as indicated on the image. 
+After navigating to the desired application, we are only concerned with the "[General Information](#general-information)" and "[Rich Presence](#rich-presence)" sections, as indicated on the image. 
 
 ### General Information
 ![GeneralSettings](docs/GeneralSettings.png)
