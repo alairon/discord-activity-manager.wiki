@@ -1,6 +1,6 @@
 This page is a walkthrough on using the Discord Developer Portal to create and manage application IDs.
 
-Head on over to the [Discord Developer Portal](https://discord.com/developers) and sign into your Discord if prompted.
+Head on over to the [Discord Developer Portal](https://discord.com/developers) and sign in if prompted.
 
 ## Main Portal
 ![MainPortal](docs/MainPortal.png)
@@ -25,8 +25,17 @@ The unique core numeric identifier that Discord uses to know what game to broadc
 This is the name of the game that gets displayed to other users when you broadcast an activity. The name cannot be manipulated within the Activity Manager and must be modified from the Developer Portal. For example, if you need to have multiple localized names for games, you will need to create two separate applications: one for each localized name
 
 #### **App Icon**
-The default icon that will be shown to users when there isn't any Rich Presence data. In the Activity Manager, this icon will show when the user broadcasts while using the "simple" editor, or when the user does not fill out any of the rich presence fields from the "Rich Presence" editor. In our example, other users will see the "A" icon.
+The default icon that will be shown to users when there isn't any Rich Presence data available. 
 
+In the Activity Manager, this icon will be used when using the "simple" editor, or when the user does not fill out any of the rich presence fields from the "Rich Presence" editor. 
+
+In our example application shown above, other users will see the "A" icon. 
+
+![Activity with an "A" app icon](docs/AppIcon.png)
+
+Note that not having an icon configured will cause Discord to show a generic question block for the icon (seen below)
+
+![Missing Icon](docs/NoIcon.png)
 
 ### Rich Presence
 The Rich Presence section allows users to include additional information and images that other users can use to enhance their activity status. 
@@ -35,4 +44,12 @@ The Rich Presence section allows users to include additional information and ima
 The Invite section is **not** used by the Activity Manager and we will ignore this section. In our example, other users will never see the "B" icon as shown in this image.
 
 ![RPC2](docs/RPC2.png)
-The Rich Presence Assets are the icons that users will see when Rich Presence is used. These icons are all lowercase, but the spelling must be correct in order for an icon to be shown. If an icon is not set while other rich presence fields are set, anyone that views the user's profile not see any icon, even if one is set in App Icon from the General Information page.
+The Rich Presence Assets are the icons that users will see when Rich Presence is used. These icons are all lowercase, but the spelling must be correct when configuring this in the Activity Manager in order for an icon to be shown. In the example application, there are two image keys that we can use: `c` and `d`.
+
+![Correct Config](docs/RPCImageKey.png)
+![Results](docs/RPCImageKey2.png)
+
+If an incorrect or invalid key is provided while using rich presence, anyone that views the user's profile flyout not see any icon, even if one is set in App Icon from the General Information page.
+
+![Incorrect Config](docs/IncorrectKey1.png)
+![Incorrect Result](docs/IncorrectKey2.png)
