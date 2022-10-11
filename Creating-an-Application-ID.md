@@ -1,4 +1,4 @@
-This page is a walkthrough on using the Discord Developer Portal to create and manage application IDs.
+This page is a guide on using the Discord Developer Portal to create and manage application IDs.
 
 Head on over to the [Discord Developer Portal](https://discord.com/developers) and sign in if prompted.
 
